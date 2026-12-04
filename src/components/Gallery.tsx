@@ -1,14 +1,23 @@
 import { useEffect, useRef, useState } from 'react'
 import { ChevronLeft, ChevronRight, Expand, X } from 'lucide-react'
 
-const corteModules = import.meta.glob('/public/cortes/*.{jpeg,jpg,png,webp}')
-const otrosModules = import.meta.glob('/public/otros/*.{jpeg,jpg,png,webp}')
+// Photos live in src/assets so Vite emits a single hashed copy of each one.
+const corteModules = import.meta.glob<string>('../assets/gallery/cortes/*.{jpeg,jpg,png,webp}', {
+  eager: true,
+  query: '?url',
+  import: 'default',
+})
+const otrosModules = import.meta.glob<string>('../assets/gallery/otros/*.{jpeg,jpg,png,webp}', {
+  eager: true,
+  query: '?url',
+  import: 'default',
+})
 
-const toImages = (modules: Record<string, unknown>) =>
+const toImages = (modules: Record<string, string>) =>
   Object.keys(modules)
     .sort()
     .map((path) => ({
-      src: path.replace('/public', ''),
+      src: modules[path],
       alt: 'Trabajo en Clapton Barbería',
     }))
 

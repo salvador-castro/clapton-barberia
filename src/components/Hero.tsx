@@ -1,3 +1,5 @@
+import heroImage from '../assets/gallery/otros/IMG_5767.webp'
+
 export default function Hero() {
   return (
     <section
@@ -7,7 +9,7 @@ export default function Hero() {
       {/* Background image */}
       <div className="absolute inset-0">
         <img
-          src="/otros/IMG_5767.webp"
+          src={heroImage}
           alt="Clapton Barbershop interior"
           className="w-full h-full object-cover object-center"
           fetchPriority="high"
