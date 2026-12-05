@@ -1,4 +1,4 @@
-import heroImage from '../assets/gallery/otros/IMG_5767.webp'
+import heroImage from '../assets/gallery/otros/IMG_5767.webp';
 
 export default function Hero() {
   return (
@@ -101,5 +101,5 @@ export default function Hero() {
         </svg>
       </div>
     </section>
-  )
+  );
 }
