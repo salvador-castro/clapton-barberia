@@ -72,7 +72,7 @@ export default function Footer() {
         <p className="text-cream/20 text-xs text-center mt-5">
           Desarrollado por{' '}
           <a
-            href="https://salvadorcastro.vercel.app/"
+            href="https://www.salvacastro.com.ar/servicios/paginas-web"
             target="_blank"
             rel="noopener noreferrer"
             className="text-gold/50 hover:text-gold transition-colors duration-300 underline underline-offset-2"
